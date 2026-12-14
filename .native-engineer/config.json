@@ -1,0 +1,40 @@
+{
+  "projectId": "inventory-core",
+  "defaultProfile": "standard",
+  "deliveryMode": "plan-only",
+  "commands": {},
+  "roleWritePaths": {
+    "product": [
+      "docs/**"
+    ],
+    "developer": [
+      "**"
+    ],
+    "qa": [
+      "docs/**",
+      "tests/**",
+      "server/tests/**",
+      "web/tests/**",
+      "e2e/**",
+      "**/*.test.*",
+      "**/*.spec.*"
+    ],
+    "devops": [
+      "docs/**",
+      ".github/**",
+      "deploy/**",
+      "docker/**",
+      "Dockerfile*",
+      "docker-compose*.yml",
+      "docker-compose*.yaml",
+      ".env.example"
+    ]
+  },
+  "knowledgePaths": [
+    "AGENT.md",
+    "docs/INDEX.md",
+    "docs/architecture.md",
+    "README.md"
+  ],
+  "strictHeadings": true
+}
